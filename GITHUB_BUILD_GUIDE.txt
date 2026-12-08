@@ -1,0 +1,13 @@
+# How to get your APK (no PC needed, just phone)
+
+1. Go to github.com and create free account
+2. Click New Repository -> Name: AutoLockTimer -> Public -> Create
+3. Click "Add file" -> "Upload files" -> Drag ALL files from this zip (extracted)
+4. Click Commit
+5. Now click "Actions" tab at top -> Click "Build APK" workflow -> Click "Run workflow" if needed
+6. Wait 2-3 minutes, then click the latest run -> Scroll down to "Artifacts" -> Download "AutoLockTimer-APK"
+7. You'll get app-debug.apk (3-4 MB). Install on your Android 14 phone!
+
+If it says "blocked install", allow Install from unknown sources.
+
+Then enable Device Admin + set Battery to Unrestricted.
